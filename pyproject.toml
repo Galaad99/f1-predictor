@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "f1-predictor"
+version = "0.1.0"
+description = "Outil d'aide à la décision pour détecter des marchés mal pricés sur Polymarket et Kalshi pour les événements de Formule 1."
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "f1_predictor" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastf1 = "^3.8.1"
+pandas = "^2.2.0"
+numpy = "^1.26.0"
+scikit-learn = "^1.4.0"
+streamlit = "^1.41.0"
+tenacity = "^9.0.0"
+pydantic = "^2.6.0"
+httpx = "^0.27.0"
+python-dotenv = "^1.0.1"
+beautifulsoup4 = "^4.12.3"
+rapidfuzz = "^3.9.0"
+plotly = "^5.24.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.3.0"
+ruff = "^0.6.0"
+mypy = "^1.10.0"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
+

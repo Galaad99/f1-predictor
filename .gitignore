@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+.venv/
+.env
+
+# Données FastF1
+f1_predictor/data/cache/
+
+# VSCode / Cursor
+.vscode/
+.cursor/
